@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#9C27B0"
+    tools:context=".AboutActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About App"
+        android:background="@drawable/shape"
+        android:textSize="40sp"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:padding="5dp"/>
+
+    <!--    backgrouund notation-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/form_bg_shape"
+        android:padding="10dp"
+        android:layout_margin="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="At Saitah Motors, we take pride in offering a diverse selection of high-quality vehicles to suit every lifestyle and budget. From sleek sedans and powerful SUVs to reliable family cars and performance-driven models, our range is carefully curated to meet the needs of every driver.
+
+Founded on trust, excellence, and a passion for automobiles, Saitah Motors is committed to delivering not just cars, but confidence and satisfaction with every purchase. We focus on quality, affordability, and exceptional customer service, ensuring that each client finds the perfect vehicle with ease.
+
+At Saitah Motors, your journey begins with us — where variety meets value, and every drive is a step forward."
+            android:textColor="@color/white"
+            android:padding="15dp"
+            android:textSize="20sp"
+            android:id="@+id/about_text"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Speak Now"
+            android:textSize="20sp"
+            android:layout_margin="20dp"
+            android:backgroundTint="#FFA47F"
+            android:id="@+id/speak_button"/>
+
+    </LinearLayout>
+
+
+    </LinearLayout>

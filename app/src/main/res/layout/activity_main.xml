@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#9C27B0"
+
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Soko_Garden"
+        android:textSize="40sp"
+        android:textAlignment="center"
+
+        android:textColor="@color/white"
+
+        android:textStyle="bold"
+        android:background="@drawable/shape"
+        android:layout_marginTop="20dp"/>
+
+<!--    backgrouund notation-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/form_bg_shape"
+        android:padding="10dp"
+        android:layout_margin="10dp">
+
+
+<!--    sign up button-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign Up"
+        android:textSize="20sp"
+        android:backgroundTint="#FFA47F"
+        android:layout_marginTop="14dp"
+        android:id="@+id/signup"
+        android:layout_margin="20dp"/>
+
+<!--    log out button-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Log out"
+        android:id="@+id/logout"
+        android:layout_margin="20dp"
+        android:textSize="20dp"
+        android:backgroundTint="#FFA47F"
+        android:visibility="gone"/>
+
+
+    <!--    sign up button-->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:textSize="20sp"
+        android:backgroundTint="#FFA47F"
+        android:layout_marginTop="14dp"
+        android:id="@+id/signin"
+        android:layout_margin="20dp"/>
+
+
+<!--        about button-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About App"
+            android:layout_margin="20dp"
+            android:padding="14dp"
+
+            android:backgroundTint="#FFA47F"
+            android:textSize="20sp"
+            android:id="@+id/about"/>
+
+    </LinearLayout>
+
+<!--    dispaly progree bar when loading products-->
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progress"/>
+<!--    loading individual products using recycler view-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:listitem="@layout/single_item"
+        android:id="@+id/recyclerview"/>
+
+<!--    developer message-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="160dp"
+        android:text="developed by @Saitah67"
+        android:textSize="20sp"
+        android:textColor="@color/white"
+        android:layout_marginLeft="20dp"/>
+
+
+
+</LinearLayout>
